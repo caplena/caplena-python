@@ -302,7 +302,7 @@ def test_creating_a_project_succeeds(create_project: CreateProjectFunctionType) 
     assert re.search(r"^cd_", topic1.id)
     assert "price" == topic1.label
     assert "SERVICE" == topic1.category
-    assert "" == topic1.color
+    assert topic1.color is None
     assert "" == topic1.description
     assert topic1.sentiment_enabled is True
     assert {"code": 1, "label": ""} == topic1.sentiment_neutral.dict()
@@ -312,7 +312,7 @@ def test_creating_a_project_succeeds(create_project: CreateProjectFunctionType) 
     assert re.search(r"^cd_", topic2.id)
     assert "network quality" == topic2.label
     assert "SERVICE" == topic2.category
-    assert "" == topic2.color
+    assert topic2.color is None
     assert "" == topic2.description
     assert topic2.sentiment_enabled is False
     assert {"code": 4, "label": ""} == topic2.sentiment_neutral.dict()
@@ -379,7 +379,7 @@ def test_creating_a_project_with_settings_succeeds(
     assert re.search(r"^cd_", topic1.id)
     assert "price" == topic1.label
     assert "SERVICE" == topic1.category
-    assert "" == topic1.color
+    assert topic1.color is None
     assert "" == topic1.description
     assert topic1.sentiment_enabled is True
     assert {"code": 1, "label": ""} == topic1.sentiment_neutral.dict()
@@ -389,7 +389,7 @@ def test_creating_a_project_with_settings_succeeds(
     assert re.search(r"^cd_", topic2.id)
     assert "network quality" == topic2.label
     assert "SERVICE" == topic2.category
-    assert "" == topic2.color
+    assert topic2.color is None
     assert "" == topic2.description
     assert topic2.sentiment_enabled is False
     assert {"code": 4, "label": ""} == topic2.sentiment_neutral.dict()
@@ -408,7 +408,7 @@ def test_creating_a_project_with_settings_succeeds(
     assert re.search(r"^cd_", topic1.id)
     assert "label1" == topic1.label
     assert "ANOTHER" == topic1.category
-    assert "" == topic1.color
+    assert topic1.color is None
     assert "" == topic1.description
     assert topic1.sentiment_enabled is True
     assert {"code": 1, "label": ""} == topic1.sentiment_neutral.dict()
@@ -418,7 +418,7 @@ def test_creating_a_project_with_settings_succeeds(
     assert re.search(r"^cd_", topic2.id)
     assert "label2" == topic2.label
     assert "ANOTHER" == topic2.category
-    assert "" == topic2.color
+    assert topic2.color is None
     assert "" == topic2.description
     assert topic2.sentiment_enabled is False
     assert {"code": 4, "label": ""} == topic2.sentiment_neutral.dict()

@@ -490,8 +490,8 @@ class ProjectDetail(
             category: str
             """Category for this topic"""
 
-            color: str
-            """Color for this topic."""
+            color: Optional[str]
+            """Color for this topic as a hex string, or ``None`` if unset."""
 
             description: str
             """Description for this topic."""
