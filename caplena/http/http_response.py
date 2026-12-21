@@ -10,8 +10,9 @@ class HttpResponse:
         if hasattr(self, "_json"):
             return self._json
         elif self.text:
-            self._json = json.loads(self.text)
-            return self._json
+            data: Dict[str, Any] = json.loads(self.text)
+            self._json = data
+            return data
         else:
             return None
 
