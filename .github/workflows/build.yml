@@ -54,6 +54,8 @@ jobs:
           destination-repository-name: docs-external-site
           source-directory: docs/build/html/
           target-directory: public/sdk/python/
-          user-email: admin@caplena.com
+          # caplena-ci-bot[bot] user id (not the App id) so commits link to the App
+          user-name: 'caplena-ci-bot[bot]'
+          user-email: '265496083+caplena-ci-bot[bot]@users.noreply.github.com'
           target-branch: main
           commit-message: Update SDK documentation ORIGIN_COMMIT
